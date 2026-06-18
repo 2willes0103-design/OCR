@@ -1,0 +1,19 @@
+{
+  "camera_index": 1,
+  "port": 8000,
+  "debug": true,
+  "available_cameras": [
+    {
+      "index": 0,
+      "name": "Integrated Webcam"
+    },
+    {
+      "index": 1,
+      "name": "USB  Live camera"
+    },
+    {
+      "index": 2,
+      "name": "USB  Live camera"
+    }
+  ]
+}

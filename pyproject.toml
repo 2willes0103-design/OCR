@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "ocr-fastapi-server"
+version = "2.2.0"
+description = "OCR API Server with EasyOCR, DocTR, and TesseractOCR"
+authors = ["Your Name <you@example.com>"]
+
+[tool.system-requirements]
+# 安裝方式：install.bat 會自動處理以下系統相依
+python = "3.12.9"
+vcredist = "Visual C++ Redistributable 2022 (x64)"
+vcredist_url = "https://aka.ms/vs/17/release/vc_redist.x64.exe"
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+fastapi = "*"
+uvicorn = "*"
+opencv-python = "*"
+numpy = "*"
+Pillow = "*"
+torch = ">=2.0,<3.0"
+torchvision = ">=0.15,<1.0"
+easyocr = "*"
+python-doctr = "*"
+pytesseract = "*"
+wmi = "*"
+
+[tool.poetry.group.build.dependencies]
+pyinstaller = ">=6.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
